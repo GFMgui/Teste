@@ -1,0 +1,22 @@
+// GFM01 - ALUNO: GUILHERME FERREIRA MENDES - RA: 0025753
+// EXERCICIO 1 - Numero positivo ou negativo
+
+import java.util.Scanner;
+class GFM01 {
+    public static void main(String[] args) {
+     
+        Scanner teclado = new Scanner(System.in);
+        int numero;
+     
+        System.out.println("digite um numero");
+        numero = teclado.nextInt();
+     
+        if (numero > 0) {
+            System.out.println("o numero e positivo");
+        } else {
+            System.out.println("o numero e negativo");
+        }
+
+        teclado.close();
+    }
+}
